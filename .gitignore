@@ -2,6 +2,8 @@
 # podcast_rss_feeds stuff
 podcasts/
 podcasts_chunk_*/
+podcasts_*/
+
 rss_dicts/
 
 # Byte-compiled / optimized / DLL files

@@ -102,7 +102,7 @@ while not done:
     # there's also special case where 'aaz' -> 'ab' because there is no char after 'z'
     
     # dumb pbar to show progress (I can implement a proper pbar if someone cares)
-    if f'{old_term} '[1] != f'{term} '[1]:
+    if len(old_term) > 1 and len(term) > 1 and f'{old_term} '[1] != f'{term} '[1]:
         pbar.update(1)
     
     if counter % 50 == 0:
